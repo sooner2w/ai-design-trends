@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>November 2026 · AI Design Trends in UX — Breon.ai Research</title>
+<title>December 2026 · AI Design Trends in UX — Breon.ai Research</title>
 <link rel="canonical" href="https://research.breon.ai/">
-<meta name="description" content="November 2026 edition. A living research report on how artificial intelligence is reshaping UX and product design — trends, data, and role evolution. Updated monthly, sourced from primary research.">
+<meta name="description" content="December 2026 edition. A living research report on how artificial intelligence is reshaping UX and product design — trends, data, and role evolution. Updated monthly, sourced from primary research.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;450;500;600;700&display=swap" rel="stylesheet">
@@ -205,6 +205,7 @@
   .hbar-row{display:grid;grid-template-columns:190px 1fr;align-items:center;gap:12px;margin-bottom:14px}
   @media (max-width:600px){ .hbar-row{grid-template-columns:1fr;gap:4px} }
   .hbar-row .cat{font-size:13.5px;color:var(--ink-2);text-align:right;line-height:1.3}
+  .hbar-row .cat .base{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
   @media (max-width:600px){ .hbar-row .cat{text-align:left} }
   .hbar-track{position:relative;height:24px;display:flex;align-items:center}
   .hbar{
@@ -374,11 +375,11 @@
 
   <!-- HERO -->
   <div class="wrap hero">
-    <p class="eyebrow">November 2026 Report</p>
+    <p class="eyebrow">December 2026 Report</p>
     <h1>UX in the age of <em>AI</em> is a different job.</h1>
     <p class="lede">A living research report on how artificial intelligence is reshaping the product designer's role — from production to curation, from screens to systems, from interfaces to agents. Refreshed every 30 days.</p>
     <div class="meta">
-      <span class="stamp" id="updated-stamp">Last updated November 2026 · Next update December 2026 · <a href="#sources" style="color:inherit">12 sources</a></span>
+      <span class="stamp" id="updated-stamp">Last updated December 2026 · Next update January 2027 · <a href="#sources" style="color:inherit">14 sources</a></span>
     </div>
 
     <div class="kpis">
@@ -390,12 +391,12 @@
       <div class="tile reveal">
         <div class="label">Design leaders weighting AI fluency in hiring</div>
         <div class="value" id="stat-ai-fluency">50%</div>
-        <div class="note">Only 28% have updated evaluation or comp to match</div>
+        <div class="note">Only 13% have updated performance-review metrics or hiring practices</div>
       </div>
       <div class="tile reveal">
-        <div class="label">Enterprise apps with task agents by EOY</div>
-        <div class="value" id="stat-agent-apps">40%</div>
-        <div class="note">Up from under 5% in 2025 — Gartner</div>
+        <div class="label">Organizations that have deployed AI agents</div>
+        <div class="value" id="stat-agent-apps">17%</div>
+        <div class="note">Gartner 2026 Hype Cycle — against its own 40%-of-apps-by-2026 forecast</div>
       </div>
       <div class="tile reveal">
         <div class="label">AI hiring growth, design roles</div>
@@ -406,11 +407,11 @@
 
     <!-- HIGHLIGHTS_START -->
     <div class="highlights">
-      <p class="hl-kicker">What changed this month · November 2026</p>
+      <p class="hl-kicker">What changed this month · December 2026</p>
       <ul>
-        <li><b>The canvas now assumes an agent is already working, not experimenting.</b> Figma's Q3 2026 results (reported 4 November) show the Figma agent's transition out of beta, completed by 31 October, drove weekly AI credit consumption up <b>2.5x</b> and MCP write-back usage up <b>4x</b> quarter over quarter; <b>65%</b> of its largest paid customers now run the agent weekly and over <b>80%</b> consume AI credits at all (Figma Q3 2026 prepared remarks). Code Layers — treating code as a design material directly on the canvas — moved to open beta the same quarter. Inside a Figma shop, "I haven't tried the agent yet" stopped being a neutral position.</li>
-        <li><b>Multi-agent orchestration just got a price tag.</b> Google's Gemini 4 Carbon went generally available on 10 November, shipping alongside a preview of <em>/swarm</em> in Antigravity — one prompt dispatching a coordinated team of agents — with token pricing confirmed to double on 1 December. Agentic UX stops being only an interaction-design question once spinning up a swarm has a visible unit cost; deciding <em>when</em> an agent escalates to a team becomes a budget call as much as a UX one.</li>
-        <li><b>The EU's synthetic-content marking deadline is now 11 days out.</b> Systems already on the market before 2 August 2026 must meet Article 50(2)'s machine-readable marking duty for generated audio, image, video and text by <b>2 December 2026</b> — exposure runs to <b>€15m or 3% of worldwide turnover</b>. Last month this was eight weeks away; designers shipping the disclosure layer — telling someone they're talking to a machine, labeling a deepfake "in a clear and distinguishable manner" — are now against a hard date, not a policy footnote.</li>
+        <li><b>The disclosure layer stops being a policy footnote on 2 December.</b> Generative systems placed on the EU market before 2 August 2026 must satisfy Article 50(2)'s machine-readable marking <em>and</em> detection duty from <b>2 December 2026</b> — and the same date brings two new Article 5 prohibitions into application under Regulation (EU) 2026/1744. The Commission's own Article 50 guidelines close the obvious shortcut: a deployer <b>cannot</b> rely on the provider's machine-readable mark to discharge the human-facing disclosure duty, because such marks are not "clear and distinguishable" to the people exposed to the content. Marking is engineering. The legible label is design work — now a separate obligation carrying up to <b>€15m or 3%</b> of worldwide turnover under Article 99(4).</li>
+        <li><b>Agent failure is the base case, and the stop button is mostly unbuilt.</b> Gartner's 16 November release reports <b>95%</b> of infrastructure &amp; operations organizations have had at least one agent-related incident in the past 12 months (n=298 I&amp;O leaders, US &amp; UK, fielded June–July 2026), while only <b>15%</b> have automatic circuit breakers to halt a runaway agent and <b>57%</b> call their own governance weak. Every remedy Gartner lists is an interface problem: human sign-off on high-impact actions, traceable agent reasoning, spend caps, kill switches. Meanwhile its 2026 Hype Cycle puts organizations that have actually deployed agents at <b>17%</b> — against the 40%-of-enterprise-apps forecast that comes due this month. The brief has shifted from making an agent feel capable to making it interruptible.</li>
+        <li><b>Agents moved off the canvas and into the file.</b> At MAX on <b>10 November</b> Adobe put its Creative Agent into beta across Premiere, Illustrator, InDesign, After Effects and Frame.io, and previewed local MCP integrations — a third-party agent driving those apps on native project files, with layers, vectors, bins and sequences left editable; private beta in early 2027. On <b>23 November</b> Figma made its agent generally available in FigJam and Slides on paid plans, turning a board of feedback into a draft spec and a spec outline into a deck; from <b>30 November</b> templates and skills can be published to a workspace, Enterprise first. Two consequences for designers: file structure is now an interface that agents read, and a design system's scope now includes the agent behaviour your org publishes.</li>
       </ul>
     </div>
     <!-- HIGHLIGHTS_END -->
@@ -441,25 +442,25 @@
           <span class="num">03</span>
           <h3>Agentic UX</h3>
           <p>Designing for software that acts, not just responds: plan-and-execute previews, confidence signaling, progressive delegation. Trust is the interface now.</p>
-          <div class="signal"><b>40%</b> of enterprise apps ship task agents this year</div>
+          <div class="signal"><b>95%</b> hit an agent-related incident in 12 months — Gartner</div>
         </article>
         <article class="trend reveal">
           <span class="num">04</span>
           <h3>Prompt-Driven Prototyping</h3>
           <p>Idea to interactive prototype in a sitting. Prompting is the new sketching — and prompt literacy is showing up as a line item on design job specs.</p>
-          <div class="signal"><b>26%</b> faster on interaction prototypes — designers' only clear gain</div>
+          <div class="signal"><b>~20%</b> faster overall — the gain lands on PMs, not designers</div>
         </article>
         <article class="trend reveal">
           <span class="num">05</span>
           <h3>Multimodal Interfaces</h3>
           <p>Voice, vision, gesture, and text converging into single fluid experiences. The screen is one surface among several, and flows must survive the handoff between them.</p>
-          <div class="signal"><b>+9 pts</b> year on year in image &amp; video generation</div>
+          <div class="signal"><b>+9 pts</b> year on year in image &amp; video generation — Designer Fund</div>
         </article>
         <article class="trend reveal">
           <span class="num">06</span>
           <h3>Ethical &amp; Transparent AI</h3>
           <p>Explainability and consent moved from principle to legal requirement. Designers own the disclosure layer: what the AI did, why, and how to override it.</p>
-          <div class="signal"><b>2 Dec 2026</b> — machine-readable marking deadline, EU AI Act Art. 50</div>
+          <div class="signal"><b>2 Dec 2026</b> — marking duty applies, EU AI Act Art. 50(2)</div>
         </article>
       </div>
     </div>
@@ -477,31 +478,27 @@
 
         <div class="chart-card" style="background:var(--page)">
           <h3>How AI shows up in design work</h3>
-          <p class="sub">Figma <em>State of the Designer 2026</em> · fielded by NewtonX · 906 designers across NA, APAC, Europe, LATAM &amp; the Middle East</p>
+          <p class="sub">Figma <em>State of the Designer 2026</em> · fielded by NewtonX · 906 designers across NA, APAC, Europe, LATAM &amp; the Middle East. Adoption is the full sample; the sentiment measures are reported only for designers who increased their AI use, so the bases differ.</p>
 
           <!-- SURVEY_CHART_START -->
           <div class="hbar-row">
-            <span class="cat">Use generative AI in their work</span>
-            <div class="hbar-track"><div class="hbar" style="width:0" data-w="72%" tabindex="0" role="img" aria-label="Use generative AI in their work: 72 percent" data-tip-value="72%" data-tip-label="Use generative AI in their work"><span class="hbar-val">72%</span></div></div>
+            <span class="cat">Use generative AI in their work<span class="base">all 906 respondents</span></span>
+            <div class="hbar-track"><div class="hbar" style="width:0" data-w="72%" tabindex="0" role="img" aria-label="Use generative AI in their work, all 906 respondents: 72 percent" data-tip-value="72%" data-tip-label="Use generative AI in their work"><span class="hbar-val">72%</span></div></div>
           </div>
           <div class="hbar-row">
-            <span class="cat">Say AI improves the quality of their designs</span>
-            <div class="hbar-track"><div class="hbar" style="width:0" data-w="91%" tabindex="0" role="img" aria-label="Say AI improves the quality of their designs: 91 percent" data-tip-value="91%" data-tip-label="Say AI improves the quality of their designs"><span class="hbar-val">91%</span></div></div>
+            <span class="cat">Say AI improves the quality of their outputs<span class="base">of designers increasing their AI use</span></span>
+            <div class="hbar-track"><div class="hbar" style="width:0" data-w="91%" tabindex="0" role="img" aria-label="Say AI improves the quality of their outputs, among designers increasing their AI use: 91 percent" data-tip-value="91%" data-tip-label="Improves quality of outputs"><span class="hbar-val">91%</span></div></div>
           </div>
           <div class="hbar-row">
-            <span class="cat">Say they are working faster</span>
-            <div class="hbar-track"><div class="hbar" style="width:0" data-w="89%" tabindex="0" role="img" aria-label="Say they are working faster: 89 percent" data-tip-value="89%" data-tip-label="Say they are working faster"><span class="hbar-val">89%</span></div></div>
+            <span class="cat">Say they are working faster<span class="base">of designers increasing their AI use</span></span>
+            <div class="hbar-track"><div class="hbar" style="width:0" data-w="89%" tabindex="0" role="img" aria-label="Say they are working faster, among designers increasing their AI use: 89 percent" data-tip-value="89%" data-tip-label="Working faster"><span class="hbar-val">89%</span></div></div>
           </div>
           <div class="hbar-row">
-            <span class="cat">Say decision-making power boosts performance</span>
-            <div class="hbar-track"><div class="hbar" style="width:0" data-w="87%" tabindex="0" role="img" aria-label="Say decision-making power boosts their performance: 87 percent" data-tip-value="87%" data-tip-label="Say decision-making power boosts performance"><span class="hbar-val">87%</span></div></div>
-          </div>
-          <div class="hbar-row">
-            <span class="cat">Say they are collaborating better</span>
-            <div class="hbar-track"><div class="hbar" style="width:0" data-w="80%" tabindex="0" role="img" aria-label="Say they are collaborating better: 80 percent" data-tip-value="80%" data-tip-label="Say they are collaborating better"><span class="hbar-val">80%</span></div></div>
+            <span class="cat">Say they collaborate better across teams<span class="base">of designers increasing their AI use</span></span>
+            <div class="hbar-track"><div class="hbar" style="width:0" data-w="80%" tabindex="0" role="img" aria-label="Say they collaborate better across teams, among designers increasing their AI use: 80 percent" data-tip-value="80%" data-tip-label="Collaborating better across teams"><span class="hbar-val">80%</span></div></div>
           </div>
           <!-- SURVEY_CHART_END -->
-          <p class="axis-note" id="survey-note">Direction of travel matters more than the level: designers increasing their AI use are <b>25% more likely</b> to report rising job satisfaction, while <b>40%</b> of those whose use stayed flat say the job is getting worse. Separately, Designer Fund puts daily use at <b>75%</b> — close enough to Figma's 72% that two independent surveys agree on the shape.</p>
+          <p class="axis-note" id="survey-note">Direction of travel matters more than the level: designers increasing their AI use are <b>25% more likely</b> to report rising job satisfaction, yet only <b>36%</b> say the profession itself is getting better. Separately, Designer Fund puts daily use at <b>75%</b> — close enough to Figma's 72% that two independent surveys agree on the shape.</p>
 
           <details class="tbl">
             <summary>View data as table</summary>
@@ -509,11 +506,10 @@
               <thead><tr><th>Measure</th><th class="num">Share</th></tr></thead>
               <tbody>
                 <!-- SURVEY_TABLE_START -->
-                <tr><td>Use generative AI in their work</td><td class="num">72%</td></tr>
-                <tr><td>Say AI improves the quality of their designs</td><td class="num">91%</td></tr>
-                <tr><td>Say they are working faster</td><td class="num">89%</td></tr>
-                <tr><td>Say decision-making power boosts performance</td><td class="num">87%</td></tr>
-                <tr><td>Say they are collaborating better</td><td class="num">80%</td></tr>
+                <tr><td>Use generative AI in their work <em>(all 906 respondents)</em></td><td class="num">72%</td></tr>
+                <tr><td>Say AI improves the quality of their outputs <em>(of designers increasing their AI use)</em></td><td class="num">91%</td></tr>
+                <tr><td>Say they are working faster <em>(of designers increasing their AI use)</em></td><td class="num">89%</td></tr>
+                <tr><td>Say they collaborate better across teams <em>(of designers increasing their AI use)</em></td><td class="num">80%</td></tr>
                 <!-- SURVEY_TABLE_END -->
               </tbody>
             </table>
@@ -570,7 +566,7 @@
       <div class="sec-head">
         <p class="kicker">Role Evolution</p>
         <h2>From production to curation to orchestration</h2>
-        <p>The role isn't shrinking — it's climbing the stack, and the boundary is dissolving both ways. <b>65%</b> of designers say they are taking on more product or engineering work, while <b>40%</b> report PMs and engineers contributing more to design. About half have shipped AI-generated code to production, and <em>AI UX Designer</em> is now the fastest-growing AI job title in Design &amp; Make at <b>+145%</b>.</p>
+        <p>The role isn't shrinking — it's climbing the stack, and the boundary is dissolving both ways. Designers report absorbing more product and engineering work — coding, prototyping, research — while <b>40%</b> say their PMs and engineers now do more design. <b>50%</b> have shipped AI-generated code to production, and <em>AI UX Designer</em> is now the fastest-growing AI job title in Design &amp; Make at <b>+145%</b>.</p>
       </div>
       <div class="roles">
         <div class="role reveal">
@@ -642,18 +638,20 @@
         <h2>Where the numbers come from</h2>
       </div>
       <ol>
-        <li><a href="https://stateofaidesign.com/" target="_blank" rel="noopener">Designer Fund &amp; Foundation Capital — <em>AI in Design Report 2026</em></a> <span class="src-note">primary survey, 900+ designers across 60+ countries plus 25+ interviews — daily/weekly adoption, shipped-code, tooling, role-scope and hiring figures</span></li>
-        <li><a href="https://www.figma.com/blog/state-of-the-designer-2026/" target="_blank" rel="noopener">Figma — <em>State of the Designer 2026</em></a> <span class="src-note">primary survey, fielded by NewtonX, n=906 designers across NA, APAC, Europe, LATAM &amp; the Middle East — the 72% adoption and all sentiment figures</span></li>
-        <li><a href="https://arxiv.org/abs/2609.26725" target="_blank" rel="noopener">Stewart, Anise, Hogan &amp; Griffin (Figma) — <em>Does AI Save Time on Product Design? A Randomized Controlled Experiment of AI Prompt-to-Design Workflows</em></a> <span class="src-note">arXiv:2609.26725, 22 September 2026; randomised trial, n=100 (50 designers, 50 PMs), three standardised UI tasks — the 35% PM gain, 26% interaction-prototype gain and null aggregate result for designers</span></li>
-        <li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025" target="_blank" rel="noopener">Gartner — task-specific AI agents in enterprise apps</a> <span class="src-note">40% by 2026, up from under 5% in 2025</span></li>
+        <li><a href="https://stateofaidesign.com/" target="_blank" rel="noopener">Designer Fund &amp; Foundation Capital — <em>AI in Design Report 2026</em></a> <span class="src-note">primary survey, 900+ designers across 60+ countries, fielded Q1 2026, 86% product designers — the 75% daily and 91% weekly adoption, the 50% who have shipped AI-generated code, the 40% whose PMs and engineers now do more design, the 50% of leaders weighting AI fluency and the 13% who have updated review or hiring practices, and the +9 pts in image &amp; video generation</span></li>
+        <li><a href="https://www.figma.com/reports/state-of-the-designer-2026/" target="_blank" rel="noopener">Figma — <em>State of the Designer 2026</em></a> <span class="src-note">primary survey, fielded by NewtonX, n=906 designers across NA, APAC, Europe, LATAM &amp; the Middle East — the 72% adoption figure for the full sample; the 91%, 89% and 80% sentiment figures are reported for designers who increased their AI use, as are the 25% job-satisfaction and 36% profession-outlook figures</span></li>
+        <li><a href="https://arxiv.org/abs/2609.26725" target="_blank" rel="noopener">Stewart, Anise, Hogan &amp; Griffin (Figma) — <em>Does AI Save Time on Product Design? A Randomized Controlled Experiment of AI Prompt-to-Design Workflows</em></a> <span class="src-note">arXiv:2609.26725, 22 September 2026; randomised trial, n=100 (50 designers, 50 PMs), three standardised UI tasks — roughly 20% shorter completion times overall among those who finished, concentrated in product managers, with no statistically significant aggregate saving for designers</span></li>
+        <li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028" target="_blank" rel="noopener">Gartner — weak AI governance and business-critical service disruptions</a> <span class="src-note">press release, 16 November 2026; survey of 298 I&amp;O leaders in the US and UK fielded June–July 2026 — 95% had at least one agent-related incident in 12 months, 57% describe their governance as weak, only 15% have automatic circuit breakers</span></li>
+        <li><a href="https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai" target="_blank" rel="noopener">Gartner — <em>2026 Hype Cycle for Agentic AI</em></a> <span class="src-note">17% of organizations have deployed AI agents to date, with more than 60% expecting to within two years</span></li>
+        <li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025" target="_blank" rel="noopener">Gartner — task-specific AI agents in enterprise apps</a> <span class="src-note">the forecast now coming due: 40% of enterprise apps by 2026, up from under 5% in 2025</span></li>
         <li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-03-12-gartner-predicts-over-20-percent-of-workplace-apps-will-use-ai-driven-personalization-algorithms-for-adaptive-worker-experiences-by-2028" target="_blank" rel="noopener">Gartner — AI-driven personalisation for adaptive worker experiences</a> <span class="src-note">more than 20% of digital workplace apps by 2028 — the traceable adaptive-UI projection</span></li>
-        <li><a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act" target="_blank" rel="noopener">European Commission — transparency obligations under Article 50 of the AI Act</a> <span class="src-note">official FAQ; Article 50 applies from 2 August 2026, machine-readable marking from 2 December 2026 for systems already on the market, fines to €15m or 3% of worldwide turnover</span></li>
-        <li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">Regulation (EU) 2026/1744 — Digital Omnibus on AI</a> <span class="src-note">official text; high-risk obligations deferred to December 2027, Article 50 transparency not deferred</span></li>
-        <li><a href="https://adsknews.autodesk.com/en/news/2026-ai-jobs-report/" target="_blank" rel="noopener">Autodesk — <em>2026 AI Jobs Report</em></a> <span class="src-note">published 13 July 2026; AI hiring across Design &amp; Make up 147% over two years and 33% in the past year, <em>AI UX Designer</em> the fastest-growing title at +145%, design skills the #1 in-demand AI skill</span></li>
-        <li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">OpenAI — <em>Introducing dots</em></a> <span class="src-note">first-party announcement, 29 September 2026 — always-on agents reached via ChatGPT, text message, email and Slack; Pro access excludes the EEA, Switzerland and the UK at launch</span></li>
-        <li><a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener">US Bureau of Labor Statistics — Web Developers &amp; Digital Designers</a> <span class="src-note">baseline occupational projection, updated this cycle: 5% growth 2025–35, about 13,600 openings a year</span></li>
-        <li><a href="https://s206.q4cdn.com/973901332/files/content_files/Figma-Q3-2026-Prepared-Remarks.pdf" target="_blank" rel="noopener">Figma — Third Quarter 2026 Prepared Remarks</a> <span class="src-note">first-party investor-relations document, 4 November 2026 — agent's transition out of beta completed 31 October, the 2.5x weekly AI credit consumption increase, 4x MCP write-back growth, and the 65%/80%+ paid-customer agent and credit usage figures</span></li>
-        <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener">Google DeepMind — <em>Gemini 4 Carbon is now available</em></a> <span class="src-note">first-party announcement, 10 November 2026 — general availability, the /swarm preview in Antigravity, and the 1 December token-price increase</span></li>
+        <li><a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act" target="_blank" rel="noopener">European Commission — transparency obligations under Article 50 of the AI Act</a> <span class="src-note">official FAQ; Article 50 applies from 2 August 2026, with a limited grace period to 2 December 2026 covering only the Article 50(2) marking and detection duty for systems already on the market, and no retroactive marking of content generated before 2 August 2026</span></li>
+        <li><a href="https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations" target="_blank" rel="noopener">European Commission — guidelines on transparency obligations for providers and deployers of certain AI systems</a> <span class="src-note">official guidelines, C(2026) 5054; deployers cannot rely on the provider's machine-readable marking to discharge the human-facing disclosure duty, marking without detection means does not suffice, and fines run to €15m or 3% of worldwide annual turnover under Article 99(4)</span></li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng" target="_blank" rel="noopener">Regulation (EU) 2026/1744 — Digital Omnibus on AI</a> <span class="src-note">official text, 8 July 2026, in force 27 July 2026; sets the 2 December 2026 transition for Article 50(2) marking and brings two new Article 5 prohibitions into application on the same date</span></li>
+        <li><a href="https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools" target="_blank" rel="noopener">Adobe — Creative Cloud agentic workflows at MAX 2026</a> <span class="src-note">first-party announcement, 10 November 2026 — Creative Agent in beta across Premiere, Illustrator, InDesign, After Effects and Frame.io, and local MCP integrations previewed for private beta in early 2027</span></li>
+        <li><a href="https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/" target="_blank" rel="noopener">Figma — <em>The Figma Agent Is Now Available in FigJam and Slides</em></a> <span class="src-note">first-party announcement, 23 November 2026 — general availability on paid plans; workspace publishing of templates and skills followed on 30 November, Enterprise first</span></li>
+        <li><a href="https://adsknews.autodesk.com/en/news/2026-ai-jobs-report/" target="_blank" rel="noopener">Autodesk — <em>2026 AI Jobs Report</em></a> <span class="src-note">analysis of more than 4 million job postings over three years with GlobalData; AI hiring across Design &amp; Make up 147% over two years and 33% in the past year, <em>AI UX Designer</em> the fastest-growing title at +145%, design the #1 in-demand AI skill for the second year running</span></li>
+        <li><a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener">US Bureau of Labor Statistics — Web Developers &amp; Digital Designers</a> <span class="src-note">baseline occupational projection: 5% growth 2025–35 against a 3% all-occupation average, about 13,600 openings a year; BLS notes AI and improving tooling may soften growth</span></li>
       </ol>
     </div>
   </section>
@@ -684,7 +682,7 @@
     </div>
     <div class="foot-meta">
       <span>A project by <strong>Breon.ai</strong> · How AI is reshaping the product designer's role</span>
-      <span id="footer-updated">Updated November 2026 · Refreshed every 30 days</span>
+      <span id="footer-updated">Updated December 2026 · Refreshed every 30 days</span>
     </div>
   </div>
 </footer>
