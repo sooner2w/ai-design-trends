@@ -109,3 +109,10 @@ Update the source count in `#updated-stamp` to match the actual number of entrie
   bare second 91% out of the tiles, signals and axis note so the two never collide.
 - Do not add any reference to Side B Studio or sideb.studio. The two properties are
   deliberately kept separate.
+- **December 2026 is labelled as the "2026 Year-End Report"** at the author's request: the
+  `<title>`, meta description, `.eyebrow`, `#updated-stamp` and `.hl-kicker` say year-end
+  rather than "December 2026" (the footer keeps the month). The January 2027 refresh goes
+  back to ordinary month labels in all six places. The "2026 in review" block between
+  `YEAR_REVIEW_START/END` is year-end content with its own four primary sources
+  (Anthropic ×2, OpenAI ×2); leave it in place until the author asks for it to be removed,
+  and keep those sources while it stays.
